@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="48" viewBox="0 0 220 48" fill="none">
+  <g transform="translate(8, 8)">
+    <path
+      d="M24.2 10.6C22.4 7.7 19.3 5.8 15.8 5.8C10.1 5.8 5.5 10.4 5.5 16.1C5.5 21.8 10.1 26.4 15.8 26.4C21.1 26.4 25.4 22.5 26 17.4H16.4"
+      stroke="#F4F4F7"
+      stroke-width="3.1"
+      stroke-linecap="square"
+      stroke-linejoin="miter"
+    />
+    <path
+      d="M17.4 16.2L24.6 9M24.6 9H19.8M24.6 9V13.8"
+      stroke="#B794F6"
+      stroke-width="2.5"
+      stroke-linecap="square"
+      stroke-linejoin="miter"
+    />
+  </g>
+  <text
+    x="52"
+    y="32"
+    fill="#F4F4F7"
+    font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+    font-size="24"
+    font-weight="700"
+    letter-spacing="4"
+  >GAMEIFY</text>
+</svg>

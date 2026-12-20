@@ -1,6 +1,12 @@
 <div align="center">
 
-# GameIfy
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="docs/logo-light.svg" />
+  <img alt="GameIfy" src="docs/logo-dark.svg" width="220" />
+</picture>
+
+<br />
 
 **Esports Scout & Recruitment Network**
 
@@ -12,7 +18,7 @@ A dark-minimalist scouting platform built to help unsigned and amateur players s
 ![Vite](https://img.shields.io/badge/Vite-6-B794F6?style=flat-square&logo=vite&logoColor=B794F6&labelColor=121218)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-B794F6?style=flat-square&logo=tailwindcss&logoColor=B794F6&labelColor=121218)
 
-[Features](#features) · [Supported Games](#supported-games) · [Routes](#routes) · [Getting Started](#getting-started) · [Roadmap](#roadmap)
+[Preview](#preview) · [Features](#features) · [Supported Games](#supported-games) · [Routes](#routes) · [Getting Started](#getting-started) · [Roadmap](#roadmap)
 
 </div>
 
@@ -28,15 +34,17 @@ GameIfy started as a school ICT project and grew into a passion project around a
 
 ---
 
-<!--
 ## Preview
 
-Uncomment once screenshots are added under docs/screenshots/:
+| Landing Page | Scout Search & Filters |
+| :---: | :---: |
+| ![Landing Page](docs/screenshots/landing.png) | ![Scout Search](docs/screenshots/discover.png) |
 
-| Landing Page | Scout Search | Player Profile & CV |
-| :---: | :---: | :---: |
-| ![Landing Page](docs/screenshots/landing.png) | ![Scout Search](docs/screenshots/discover.png) | ![Player Profile](docs/screenshots/profile.png) |
--->
+| Player Profile & Stats | Shareable Esports CV |
+| :---: | :---: |
+| ![Player Profile](docs/screenshots/profile.png) | ![Shareable Esports CV](docs/screenshots/cv.png) |
+
+---
 
 ## Features
 
@@ -141,7 +149,7 @@ GameIfy uses React Router's `HashRouter` so deep links and shareable CV URLs wor
 
 ```bash
 # Clone the repository
-git clone https://github.com/starm1lka/gameify.git
+git clone https://github.com/m1lkacsokker/gameify.git
 cd gameify
 
 # Install dependencies
@@ -164,6 +172,10 @@ npm run preview
 
 ```text
 gameify/
+├── docs/
+│   ├── logo-dark.svg           # Dark-mode header SVG wordmark
+│   ├── logo-light.svg          # Light-mode header SVG wordmark
+│   └── screenshots/            # App screenshots embedded in README
 ├── index.html
 ├── tailwind.config.js
 ├── vite.config.ts
