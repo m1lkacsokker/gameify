@@ -1,0 +1,153 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #0B0B0F;
+    color: #F4F4F7;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  * {
+    border-color: #232332;
+  }
+
+  :focus-visible {
+    outline: 2px solid rgba(183, 148, 246, 0.7);
+    outline-offset: 2px;
+  }
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.accent-surface {
+  background-color: rgba(183, 148, 246, 0.10);
+  border-color: rgba(183, 148, 246, 0.28);
+}
+
+/* Subtle custom dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0B0F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #232332;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3C3454;
+}
+
+/* Custom range slider */
+input[type='range'] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type='range']::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 2px;
+  background: #232332;
+}
+
+input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 14px;
+  width: 14px;
+  border-radius: 9999px;
+  background: #B794F6;
+  margin-top: -5px;
+  border: 2px solid #0B0B0F;
+  transition: transform 120ms ease, background-color 120ms ease;
+}
+
+input[type='range']::-webkit-slider-thumb:hover {
+  background: #CEB5FF;
+  transform: scale(1.1);
+}
+
+/* Marquee animation for games strip if desired */
+@keyframes subtle-pulse {
+  0%, 100% {
+    opacity: 0.75;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Print Styles for Shareable Esports CV */
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  html,
+  body {
+    background: #FFFFFF !important;
+    color: #111118 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .cv-print-sheet {
+    background: #FFFFFF !important;
+    color: #111118 !important;
+    border: 1px solid #D8D8E4 !important;
+    box-shadow: none !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 20px !important;
+  }
+
+  .cv-print-sheet .cv-surface {
+    background: #F6F6FA !important;
+    border-color: #DCDCE8 !important;
+  }
+
+  .cv-print-sheet .cv-text-primary {
+    color: #111118 !important;
+  }
+
+  .cv-print-sheet .cv-text-secondary {
+    color: #464559 !important;
+  }
+
+  .cv-print-sheet .cv-text-muted {
+    color: #6B6A7D !important;
+  }
+
+  .cv-print-sheet .cv-accent {
+    color: #6D3FD6 !important;
+  }
+
+  .cv-print-sheet .cv-badge {
+    background: #EFEAFE !important;
+    border-color: #C7B2F5 !important;
+    color: #4D28A8 !important;
+  }
+
+  .cv-print-sheet .cv-verified {
+    color: #137A56 !important;
+    background: #E8F8F1 !important;
+    border-color: #9EE0C5 !important;
+  }
+}
